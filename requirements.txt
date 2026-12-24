@@ -1,0 +1,15 @@
+catboost==1.2.10
+imodels==3.0.4
+interpret-core==0.7.8
+lightgbm==4.7.0
+ngboost==0.7.0
+numba==0.68.1
+numpy==2.5.3
+pandas==2.3.3
+pyarrow==27.0.0
+pygam==0.12.0
+quantile-forest==1.5.0
+scikit-learn==1.9.1
+scipy==1.16.3
+torch==2.16.0
+xgboost==3.5.0

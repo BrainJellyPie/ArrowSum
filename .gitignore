@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+results/
+ext/
+catboost_info/
+.DS_Store
